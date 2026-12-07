@@ -1,1 +1,283 @@
-# PIC
+# PIC Microcontroller Projects
+
+A practical collection of **PIC microcontroller programs and Proteus simulation outputs** developed while learning Embedded Systems and microcontroller interfacing.
+
+This repository contains Embedded C source files and simulation screenshots, organized by topic. Use the links below to open each program and its output.
+
+## Development Tools
+
+- **Microcontroller:** PIC16F877A
+- **Programming language:** Embedded C
+- **IDE:** MPLAB X IDE
+- **Compiler:** XC8
+- **Simulation:** Proteus 8
+
+## Repository Contents
+
+| Topic | Description |
+|---|---|
+| [7 SEGMENT](#7-segment) | Common-anode and common-cathode seven-segment display programs. |
+| [ADC](#adc) | Analog-to-digital conversion. |
+| [CCP](#ccp) | Capture, Compare, and PWM modules. |
+| [I2C](#i2c) | I2C serial communication. |
+| [KEYPAD MATRIX](#keypad-matrix) | Matrix keypad interfacing. |
+| [LCD&LCD WITH SWITCH](#lcdlcd-with-switch) | LCD display, switch interfacing, and text scrolling. |
+| [LED&LED WITH SWITCH](#ledled-with-switch) | LED control, switch input, and LED patterns. |
+| [SPI](#spi) | SPI serial communication. |
+| [SYNC AND ASYNC](#sync-and-async) | Synchronous and asynchronous USART communication. |
+| [TIMER](#timer) | Timer0, Timer1, and Timer2. |
+| [PROJECTS](#projects) | Combined PIC mini-projects. |
+
+---
+
+## 7 SEGMENT
+
+**Source code**
+
+- [COMMON_ANODE_0_9.c](7%20SEGMENT/PROGRAM/COMMON_ANODE_0_9.c)
+- [COMMON_ANODE_0_99.c](7%20SEGMENT/PROGRAM/COMMON_ANODE_0_99.c)
+- [COMMON_CATHODE_0_9.c](7%20SEGMENT/PROGRAM/COMMON_CATHODE_0_9.c)
+- [COMMON_CATHODE_0_99.c](7%20SEGMENT/PROGRAM/COMMON_CATHODE_0_99.c)
+
+**Simulation output**
+
+- [View COMMOM-ANODE-0-99.png](7%20SEGMENT/OUTPUT/COMMOM-ANODE-0-99.png)
+- [View COMMON-ANODE-0-9.png](7%20SEGMENT/OUTPUT/COMMON-ANODE-0-9.png)
+- [View COMMON-CATHODE-0-9.png](7%20SEGMENT/OUTPUT/COMMON-CATHODE-0-9.png)
+- [View COMMON-CATHODE-0-99.png](7%20SEGMENT/OUTPUT/COMMON-CATHODE-0-99.png)
+
+## ADC
+
+**Source code**
+
+- [ADC 1.c](ADC/PROJECT/ADC%201.c)
+
+**Simulation output**
+
+- [View ADC 1.png](ADC/OUTPUT/ADC%201.png)
+
+## CCP
+
+### CAPTURE
+
+**Source code**
+
+- [CAPTURE RISING.c](CCP/CAPTURE/PROJECT/CAPTURE%20RISING.c)
+- [CAPTURE_FALLING.c](CCP/CAPTURE/PROJECT/CAPTURE_FALLING.c)
+
+**Simulation output**
+
+- [View CAPTURE FALLING.png](CCP/CAPTURE/OUTPUT/CAPTURE%20FALLING.png)
+- [View CAPTURE RISING.png](CCP/CAPTURE/OUTPUT/CAPTURE%20RISING.png)
+
+### COMPARE
+
+**Source code**
+
+- [CAMPARE.c](CCP/COMPARE/PROJECT/CAMPARE.c)
+
+**Simulation output**
+
+- [View COMPARE.png](CCP/COMPARE/OUTPUT/COMPARE.png)
+
+### PWM
+
+**Source code**
+
+- [PWM.c](CCP/PWM/PROJECT/PWM.c)
+
+**Simulation output**
+
+- [View PWM.png](CCP/PWM/OUTPUT/PWM.png)
+
+## I2C
+
+**Source code**
+
+- [I2C.c](I2C/PROJECT/I2C.c)
+
+**Simulation output**
+
+- [View I2C.png](I2C/OUTPUT/I2C.png)
+
+## KEYPAD MATRIX
+
+**Source code**
+
+- [KEYPAD_MATRIX_01.c](KEYPAD%20MATRIX/PROGRAM/KEYPAD_MATRIX_01.c)
+- [KEYPAD_MATRIX_02.c](KEYPAD%20MATRIX/PROGRAM/KEYPAD_MATRIX_02.c)
+- [KEYPAD_MATRIX_03.c](KEYPAD%20MATRIX/PROGRAM/KEYPAD_MATRIX_03.c)
+
+**Simulation output**
+
+- [View KEYPAD-MATRIX-01.png](KEYPAD%20MATRIX/OUTPUT/KEYPAD-MATRIX-01.png)
+- [View KEYPAD-MATRIX-02.png](KEYPAD%20MATRIX/OUTPUT/KEYPAD-MATRIX-02.png)
+- [View KEYPAD-MATRIX-03.png](KEYPAD%20MATRIX/OUTPUT/KEYPAD-MATRIX-03.png)
+
+## LCD&LCD WITH SWITCH
+
+**Source code**
+
+- [LCD_DISPLAY_03.c](LCD%26LCD%20WITH%20SWITCH/PROGRAM/LCD_DISPLAY_03.c)
+- [LCD_DISPLAY_04.c](LCD%26LCD%20WITH%20SWITCH/PROGRAM/LCD_DISPLAY_04.c)
+- [LCD_DISPLAY_5.c](LCD%26LCD%20WITH%20SWITCH/PROGRAM/LCD_DISPLAY_5.c)
+- [LCD_DISPLAY__2.c](LCD%26LCD%20WITH%20SWITCH/PROGRAM/LCD_DISPLAY__2.c)
+- [LCD_SWITCH_01.c](LCD%26LCD%20WITH%20SWITCH/PROGRAM/LCD_SWITCH_01.c)
+- [LEFT_TO_RIGHT_LCD.c](LCD%26LCD%20WITH%20SWITCH/PROGRAM/LEFT_TO_RIGHT_LCD.c)
+- [RIGHT_TO_LEFT_LCD.c](LCD%26LCD%20WITH%20SWITCH/PROGRAM/RIGHT_TO_LEFT_LCD.c)
+
+**Simulation output**
+
+- [View LCD-DISPLAY-03.png](LCD%26LCD%20WITH%20SWITCH/OUTPUT/LCD-DISPLAY-03.png)
+- [View LCD-DISPLAY-2.png](LCD%26LCD%20WITH%20SWITCH/OUTPUT/LCD-DISPLAY-2.png)
+- [View LCD-DISPLAY-4.png](LCD%26LCD%20WITH%20SWITCH/OUTPUT/LCD-DISPLAY-4.png)
+- [View LCD-DISPLAY-5.png](LCD%26LCD%20WITH%20SWITCH/OUTPUT/LCD-DISPLAY-5.png)
+- [View LCD-SWITCH-01.png](LCD%26LCD%20WITH%20SWITCH/OUTPUT/LCD-SWITCH-01.png)
+- [View LEFT TO RIGHT.png](LCD%26LCD%20WITH%20SWITCH/OUTPUT/LEFT%20TO%20RIGHT.png)
+- [View RIGHT TO LEFT.png](LCD%26LCD%20WITH%20SWITCH/OUTPUT/RIGHT%20TO%20LEFT.png)
+
+## LED&LED WITH SWITCH
+
+**Source code**
+
+- [EVEN_ODD_SWITCH.c](LED%26LED%20WITH%20SWITCH/PROGRAM/EVEN_ODD_SWITCH.c)
+- [LED_ONE_BY_ONE.c](LED%26LED%20WITH%20SWITCH/PROGRAM/LED_ONE_BY_ONE.c)
+- [LED_ONE_BY_ONE_SWITCH.c](LED%26LED%20WITH%20SWITCH/PROGRAM/LED_ONE_BY_ONE_SWITCH.c)
+- [LED_ON_OFF_SWITCH.c](LED%26LED%20WITH%20SWITCH/PROGRAM/LED_ON_OFF_SWITCH.c)
+- [PATTERNANDREVERSE.c](LED%26LED%20WITH%20SWITCH/PROGRAM/PATTERNANDREVERSE.c)
+- [PATTERN_REVERSE_SWITCH.c](LED%26LED%20WITH%20SWITCH/PROGRAM/PATTERN_REVERSE_SWITCH.c)
+- [PATTERN_SWITCH.c](LED%26LED%20WITH%20SWITCH/PROGRAM/PATTERN_SWITCH.c)
+- [REVERSE_LED.c](LED%26LED%20WITH%20SWITCH/PROGRAM/REVERSE_LED.c)
+- [REVERSE_SWITCH.c](LED%26LED%20WITH%20SWITCH/PROGRAM/REVERSE_SWITCH.c)
+
+**Simulation output**
+
+- [View EVEN ODD SWITCH.png](LED%26LED%20WITH%20SWITCH/OUTPUT/EVEN%20ODD%20SWITCH.png)
+- [View LED ON OFF SWITCH.png](LED%26LED%20WITH%20SWITCH/OUTPUT/LED%20ON%20OFF%20SWITCH.png)
+- [View LED ONE BY ONE SWITCH.png](LED%26LED%20WITH%20SWITCH/OUTPUT/LED%20ONE%20BY%20ONE%20SWITCH.png)
+- [View ONE VY ONE LED.png](LED%26LED%20WITH%20SWITCH/OUTPUT/ONE%20VY%20ONE%20LED.png)
+- [View PATTERN AND REVERSE.png](LED%26LED%20WITH%20SWITCH/OUTPUT/PATTERN%20AND%20REVERSE.png)
+- [View PATTERN REVERSE SWITCH.png](LED%26LED%20WITH%20SWITCH/OUTPUT/PATTERN%20REVERSE%20SWITCH.png)
+- [View PATTERN SWITCH.png](LED%26LED%20WITH%20SWITCH/OUTPUT/PATTERN%20SWITCH.png)
+- [View REVERSE LED.png](LED%26LED%20WITH%20SWITCH/OUTPUT/REVERSE%20LED.png)
+- [View REVERSE SWITCH.png](LED%26LED%20WITH%20SWITCH/OUTPUT/REVERSE%20SWITCH.png)
+
+## SPI
+
+**Source code**
+
+- [SPI.c](SPI/PROJECT/SPI.c)
+
+**Simulation output**
+
+- [View SPI.png](SPI/OUTPUT/SPI.png)
+
+## SYNC AND ASYNC
+
+### ASYNC
+
+**Source code**
+
+- [USART_ASYNC.c](SYNC%20AND%20ASYNC/ASYNC/PROJECT/USART_ASYNC.c)
+- [USART_STRING_ASYNC.c](SYNC%20AND%20ASYNC/ASYNC/PROJECT/USART_STRING_ASYNC.c)
+
+**Simulation output**
+
+- [View ASYNC CHAR.png](SYNC%20AND%20ASYNC/ASYNC/OUTPUT/ASYNC%20CHAR.png)
+- [View ASYNC STRING.png](SYNC%20AND%20ASYNC/ASYNC/OUTPUT/ASYNC%20STRING.png)
+
+### SYNC
+
+**Source code**
+
+- [USART_STRING_SYNC.c](SYNC%20AND%20ASYNC/SYNC/PROJECT/USART_STRING_SYNC.c)
+- [USART_SYNC.c](SYNC%20AND%20ASYNC/SYNC/PROJECT/USART_SYNC.c)
+
+**Simulation output**
+
+- [View SYNC CHAR.png](SYNC%20AND%20ASYNC/SYNC/OUTPUT/SYNC%20CHAR.png)
+- [View SYNC STRING.png](SYNC%20AND%20ASYNC/SYNC/OUTPUT/SYNC%20STRING.png)
+
+## TIMER
+
+### TIMER 0
+
+**Source code**
+
+- [TIMER_0.c](TIMER/TIMER%200/PROGRAM/TIMER_0.c)
+
+**Simulation output**
+
+- [View TIMER 0.png](TIMER/TIMER%200/OUTPUT/TIMER%200.png)
+
+### TIMER 1
+
+**Source code**
+
+- [TIMER_01.c](TIMER/TIMER%201/PROGRAM/TIMER_01.c)
+
+**Simulation output**
+
+- [View TIMER 1.png](TIMER/TIMER%201/OUTPUT/TIMER%201.png)
+
+### TIMER 2
+
+**Source code**
+
+- [TIMER_02.c](TIMER/TIMER%202/PROJECT/TIMER_02.c)
+
+**Simulation output**
+
+- [View TIMER 2.png](TIMER/TIMER%202/OUTPUT/TIMER%202.png)
+
+## PROJECTS
+
+### DOOR LOCK SYSTEM
+
+**Source code**
+
+- [DOOR_LOCK_SYSTEM.c](PROJECTS/DOOR%20LOCK%20SYSTEM/PROJECT/DOOR_LOCK_SYSTEM.c)
+
+**Simulation output**
+
+- [View DOOR LOCK SYSTEM 2.png](PROJECTS/DOOR%20LOCK%20SYSTEM/OUTPUT/DOOR%20LOCK%20SYSTEM%202.png)
+- [View DOOR LOCK SYSTEM.png](PROJECTS/DOOR%20LOCK%20SYSTEM/OUTPUT/DOOR%20LOCK%20SYSTEM.png)
+
+### INTERFACE OF LCD,7SEG,KEYPAD MATRIX
+
+**Source code**
+
+- [PROJECT_INTERFACE.c](PROJECTS/INTERFACE%20OF%20LCD%2C7SEG%2CKEYPAD%20MATRIX/PROJECT/PROJECT_INTERFACE.c)
+
+**Simulation output**
+
+- [View PROJECT INTERFACE.png](PROJECTS/INTERFACE%20OF%20LCD%2C7SEG%2CKEYPAD%20MATRIX/OUTPUT/PROJECT%20INTERFACE.png)
+
+### TEMP MOINTERING
+
+**Source code**
+
+- [TEMP MOINTERING.c](PROJECTS/TEMP%20MOINTERING/PROJECT/TEMP%20MOINTERING.c)
+
+**Simulation output**
+
+- [View TEMP MOINTERING 2.png](PROJECTS/TEMP%20MOINTERING/OUTPUT/TEMP%20MOINTERING%202.png)
+- [View TEMP MOINTERING.png](PROJECTS/TEMP%20MOINTERING/OUTPUT/TEMP%20MOINTERING.png)
+
+---
+
+## How to Use
+
+1. Open the topic you want to study.
+2. Select a **Source code** link to view the Embedded C program.
+3. Select a **Simulation output** link to view the Proteus result.
+4. Build the program using MPLAB X IDE and the XC8 compiler.
+5. Run or modify the circuit in Proteus according to the pin connections used in the source code.
+
+## Note
+
+These examples are learning exercises. Pin configurations, oscillator settings, and component connections may vary between projects. Check each source file before running it on hardware.
+
+## Repository
+
+[Open the PIC repository](https://github.com/KaviyaBabu05/PIC)
