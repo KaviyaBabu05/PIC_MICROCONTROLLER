@@ -6,7 +6,7 @@ A collection of PIC microcontroller programs and practical projects developed wh
 
 Each topic includes the **Embedded C source code** and its corresponding **Proteus simulation output** wherever available.
 
-## 🛠️ Development Tools
+##  Development Tools
 
 | Tool | Purpose |
 |---|---|
@@ -15,7 +15,7 @@ Each topic includes the **Embedded C source code** and its corresponding **Prote
 | Proteus 8 | Circuit design and simulation |
 | PIC16F877A | 8-bit microcontroller |
 
-## 📂 Repository Structure
+##  Repository Structure
 
 ```text
 PIC/
@@ -33,7 +33,7 @@ PIC/
 └── README.md
 ```
 
-## ▶️ How to Run PIC Programs
+##  How to Run PIC Programs
 
 | Step | Action |
 |:---:|---|
@@ -46,7 +46,7 @@ PIC/
 
 ---
 
-## 📚 PIC Programs and Simulation Outputs
+##  PIC Programs and Simulation Outputs
 
 > Select **View Code** to open a source file. Output screenshots are shown below each project.
 
@@ -147,7 +147,7 @@ PIC/
 
 ---
 
-## 🎯 Learning Objectives
+##  Learning Objectives
 
 - Understand GPIO input and output operations.
 - Interface LEDs, switches, seven-segment displays, LCDs, and keypads.
@@ -156,10 +156,10 @@ PIC/
 - Practice SPI, I2C, and USART communication.
 - Develop and simulate small PIC-based embedded projects.
 
-## 📝 Note
+##  Note
 
 These programs are learning exercises and simulation projects. Pin connections, oscillator frequency, configuration bits, and component settings may differ between programs. Check the individual source code and Proteus circuit before running a project on hardware.
 
-## 👩‍💻 Repository
+## Repository
 
 [Explore the PIC Microcontroller Projects on GitHub](https://github.com/KaviyaBabu05/PIC)
